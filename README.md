@@ -1,4 +1,3 @@
-```text
 ;;;;;;;;;;iiiiiii;, ..:X533hHHHHHGSGGSSSGh3G####99BBB9SHr:,:,.iiiiiiiiiiiiiiiiii
 ;;;;;;;iiiiiiiiii, ...r2333HHHHS##999999#9B&B9#999999B&@Gi:;;::iiiiiiiiiiiiiiiii
 ;;;;iiiiiiiiiiii;. , .i235hHHHG###99###9&&&&&B99999999&&9Aiiri;:iiiiiiiiiiiiiiii
@@ -37,4 +36,3 @@ ii;;;;;;:.,;;i;;i;;:::;rri#@@@@@#s:.::;ii;;;;,,iG@@@@@@@9AiAXXXXXAXXAsXXXXirrirr
 ii;iii;;;.,;;ii;ii;i;:;iriS@@@@@BSHr ,:ii;;:;3G35S@@@@@@@AiAXXXX;irsXssXAsiiirrr
 ;iii;i;;i,.;;;iiii;i;::;;r#@@@@@@@BG. ,;;;;r9@@&B#&@@@@@@irAXAXXXri;;irXXrrrrsrr
 iiii;;iii;.;;;;ii;;i;::ii;M@@@@@@@@Br ,;;:,S@&@@@@@@@@@@B:sAXXsXXXsssrssXrsXriri
-```
